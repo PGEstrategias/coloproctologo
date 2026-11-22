@@ -129,4 +129,54 @@ export const blogPosts: BlogPost[] = [
     dateISO: "2026-11-05",
     readTime: "8 min",
   },
+  {
+    slug: "ligadura-hemorroides-banda-elastica",
+    title: "Ligadura de hemorroides con banda elástica: qué es, cómo se hace y cómo es la recuperación",
+    description:
+      "El Dr. José Manuel Fernández, coloproctólogo en Puebla, explica en qué consiste la ligadura de hemorroides con banda elástica, para quién está indicada, qué se siente y qué cuidados seguir después.",
+    category: "Hemorroides",
+    dateLabel: "22 de noviembre de 2026",
+    dateISO: "2026-11-22",
+    readTime: "7 min",
+  },
+  {
+    slug: "hemorroides-embarazo-posparto",
+    title: "Hemorroides en el embarazo y el posparto: por qué aparecen y cómo aliviarlas",
+    description:
+      "Por qué son tan comunes las hemorroides durante el embarazo y después del parto, qué medidas ayudan a aliviarlas de forma segura y cuándo conviene consultar a un coloproctólogo en Puebla.",
+    category: "Hemorroides",
+    dateLabel: "22 de noviembre de 2026",
+    dateISO: "2026-11-22",
+    readTime: "7 min",
+  },
+  {
+    slug: "cancer-de-colon-sintomas-factores-riesgo",
+    title: "Cáncer de colon: síntomas, factores de riesgo y cómo detectarlo a tiempo",
+    description:
+      "Conoce los síntomas del cáncer de colon y recto, quién tiene más riesgo y por qué la detección temprana con colonoscopia salva vidas. Información de un coloproctólogo en Puebla.",
+    category: "Colonoscopia",
+    dateLabel: "22 de noviembre de 2026",
+    dateISO: "2026-11-22",
+    readTime: "9 min",
+  },
+  {
+    slug: "fibra-para-hemorroides-estrenimiento",
+    title: "Fibra para hemorroides y estreñimiento: cuánta necesitas y cómo agregarla sin molestias",
+    description:
+      "Cuánta fibra necesitas al día, qué alimentos la contienen y cómo aumentarla poco a poco para mejorar el estreñimiento y prevenir hemorroides y fisuras. Guía de un coloproctólogo en Puebla.",
+    category: "Salud digestiva y colon",
+    dateLabel: "22 de noviembre de 2026",
+    dateISO: "2026-11-22",
+    readTime: "6 min",
+  },
+  {
+    slug: "recuperacion-cirugia-anal-cuidados",
+    title: "Recuperación después de una cirugía anal: cuidados, baños de asiento y señales de alarma",
+    description:
+      "Qué esperar después de una cirugía de hemorroides, fisura o fístula: control del dolor, baños de asiento, alimentación, regreso a actividades y señales que requieren atención, explicado por un coloproctólogo en Puebla.",
+    category: "Cirugía",
+    dateLabel: "22 de noviembre de 2026",
+    dateISO: "2026-11-22",
+    readTime: "8 min",
+  },
 ]
