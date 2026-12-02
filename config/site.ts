@@ -25,14 +25,21 @@ export const doctor = {
     "https://res.cloudinary.com/dxcr9utre/image/upload/v1770793713/WhatsApp_Image_2026-02-11_at_1.07.21_AM_jrjeyx.jpg",
 } as const
 
+/**
+ * Tres líneas con tres propósitos distintos. El Dr. ya no recibe llamadas en su
+ * celular, solo WhatsApp, así que el número de llamadas es el único que debe ir
+ * en un enlace tel:; los otros dos siempre van a WhatsApp.
+ */
 export const contacto = {
-  // Número de citas (WhatsApp). Formato internacional sin signos.
-  whatsapp: "522222963593",
-  whatsappDisplay: "222 296 3593",
-  // Número de urgencias (llamada y WhatsApp). Es una línea distinta a la de citas.
-  telefono: "+522225040271",
-  telefonoDisplay: "222 504 0271",
+  // Citas: WhatsApp únicamente. Formato internacional sin signos.
+  whatsapp: "522224276475",
+  whatsappDisplay: "222 427 6475",
+  // Llamadas: la única línea que atiende voz.
+  telefono: "+522222963593",
+  telefonoDisplay: "222 296 3593",
+  // Urgencias: WhatsApp únicamente, línea aparte de la de citas.
   whatsappUrgencias: "522225040271",
+  whatsappUrgenciasDisplay: "222 504 0271",
 } as const
 
 export const ubicacion = {

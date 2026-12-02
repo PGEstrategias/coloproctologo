@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion'
 import { MapPin, Clock, Phone, MessageCircle, Car, Accessibility, ShieldCheck, Landmark } from 'lucide-react'
 
-import { WHATSAPP_LINK, contacto, ubicacion } from "@/config/site"
+import { WHATSAPP_LINK, WHATSAPP_URGENCIAS, contacto, ubicacion } from "@/config/site"
 const PHONE_NUMBER = `tel:${contacto.telefono}`
 
 const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
@@ -70,14 +70,6 @@ function LocationSection() {
                 </div>
 
                 <div className="flex items-start gap-2.5 sm:gap-3">
-                  <Phone className="w-4 h-4 sm:w-5 sm:h-5 text-green-600 mt-1 flex-shrink-0" />
-                  <div>
-                    <p className="font-semibold text-sm sm:text-base text-gray-800">Urgencias</p>
-                    <a href={PHONE_NUMBER} className="text-sm text-green-700 hover:underline" onClick={handleCallClick}>{contacto.telefonoDisplay}</a>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-2.5 sm:gap-3">
                   <MessageCircle className="w-4 h-4 sm:w-5 sm:h-5 text-green-600 mt-1 flex-shrink-0" />
                   <div>
                     <p className="font-semibold text-sm sm:text-base text-gray-800">WhatsApp Citas</p>
@@ -89,6 +81,30 @@ function LocationSection() {
                       onClick={handleWhatsAppClick}
                     >
                       {contacto.whatsappDisplay}
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-2.5 sm:gap-3">
+                  <Phone className="w-4 h-4 sm:w-5 sm:h-5 text-green-600 mt-1 flex-shrink-0" />
+                  <div>
+                    <p className="font-semibold text-sm sm:text-base text-gray-800">Llamadas</p>
+                    <a href={PHONE_NUMBER} className="text-sm text-green-700 hover:underline" onClick={handleCallClick}>{contacto.telefonoDisplay}</a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-2.5 sm:gap-3">
+                  <MessageCircle className="w-4 h-4 sm:w-5 sm:h-5 text-red-500 mt-1 flex-shrink-0" />
+                  <div>
+                    <p className="font-semibold text-sm sm:text-base text-gray-800">Urgencias (WhatsApp)</p>
+                    <a
+                      href={WHATSAPP_URGENCIAS}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-green-700 hover:underline"
+                      onClick={handleWhatsAppClick}
+                    >
+                      {contacto.whatsappUrgenciasDisplay}
                     </a>
                   </div>
                 </div>
